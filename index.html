@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vini | odin - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0a1628',
+                            800: '#0f2340',
+                            700: '#1a3358',
+                            600: '#234170',
+                        },
+                        gold: {
+                            400: '#d4af37',
+                            500: '#c9a227',
+                            600: '#b8941f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-navy-900 text-gray-100 font-sans antialiased">
+    
+    <nav class="fixed top-0 w-full bg-navy-900/95 backdrop-blur-sm border-b border-navy-700 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="./OdinLogo.jpg" alt="Logo" class="w-10 h-10 rounded-full object-cover border-2 border-gold-500">
+                <span class="font-bold text-xl text-gold-500">odin</span>
+            </div>
+            <div class="hidden md:flex gap-8">
+                <a href="#bio" class="hover:text-gold-500 transition-colors">Bio</a>
+                <a href="#skills" class="hover:text-gold-500 transition-colors">Skills</a>
+                <a href="#proyectos" class="hover:text-gold-500 transition-colors">Proyectos</a>
+                <a href="#contacto" class="hover:text-gold-500 transition-colors">Contacto</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-gold-500">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-800 border-t border-navy-700">
+            <div class="flex flex-col items-center py-4 gap-4">
+                <a href="#bio" class="hover:text-gold-500 transition-colors">Bio</a>
+                <a href="#skills" class="hover:text-gold-500 transition-colors">Skills</a>
+                <a href="#proyectos" class="hover:text-gold-500 transition-colors">Proyectos</a>
+                <a href="#contacto" class="hover:text-gold-500 transition-colors">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-20">
+        <section id="bio" class="min-h-screen flex items-center justify-center px-6 py-20">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                        Hola, soy <span class="text-gold-500">Vini</span>
+                    </h1>
+                    <h2 class="text-2xl md:text-3xl text-gray-400 mb-6">
+                        Conocido como <span class="text-gold-400">@odin</span>
+                    </h2>
+                    <p class="text-lg text-gray-300 leading-relaxed mb-8">
+                        Desarrollador Python con pasión por crear soluciones elegantes y eficientes. 
+                        Especializado en backend, automatización y todo lo relacionado con datos. 
+                        Siempre aprendiendo, siempre construyendo.
+                    </p>
+                    <div class="flex gap-4 justify-center md:justify-start">
+                        <a href="#contacto" class="bg-gold-500 text-navy-900 px-6 py-3 rounded-lg font-semibold hover:bg-gold-400 transition-colors">
+                            Contactame
+                        </a>
+                        <a href="#proyectos" class="border border-gold-500 text-gold-500 px-6 py-3 rounded-lg font-semibold hover:bg-gold-500/10 transition-colors">
+                            Ver proyectos
+                        </a>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-gold-500/20 rounded-full blur-3xl"></div>
+                        <img src="./Vini.jpg" alt="Vini" class="relative w-72 h-72 md:w-96 md:h-96 object-cover rounded-full border-4 border-gold-500 shadow-2xl shadow-gold-500/20">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-20 px-6 bg-navy-800">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+                    <span class="text-gold-500">//</span> Skills
+                </h2>
+                <p class="text-gray-400 text-center mb-12">Tecnologías con las que trabajo</p>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="bg-navy-900 p-6 rounded-xl border border-navy-700 hover:border-gold-500/50 transition-colors group">
+                        <i class="fab fa-python text-5xl text-gold-500 mb-4 block"></i>
+                        <h3 class="font-semibold text-lg">Python</h3>
+                        <p class="text-gray-400 text-sm mt-2">Django, Flask, FastAPI</p>
+                    </div>
+                    
+                    <div class="bg-navy-900 p-6 rounded-xl border border-navy-700 hover:border-gold-500/50 transition-colors group">
+                        <i class="fas fa-database text-5xl text-gold-500 mb-4 block"></i>
+                        <h3 class="font-semibold text-lg">Bases de Datos</h3>
+                        <p class="text-gray-400 text-sm mt-2">PostgreSQL, SQLite, MongoDB</p>
+                    </div>
+                    
+                    <div class="bg-navy-900 p-6 rounded-xl border border-navy-700 hover:border-gold-500/50 transition-colors group">
+                        <i class="fab fa-docker text-5xl text-gold-500 mb-4 block"></i>
+                        <h3 class="font-semibold text-lg">DevOps</h3>
+                        <p class="text-gray-400 text-sm mt-2">Docker, Git, CI/CD</p>
+                    </div>
+                    
+                    <div class="bg-navy-900 p-6 rounded-xl border border-navy-700 hover:border-gold-500/50 transition-colors group">
+                        <i class="fas fa-chart-line text-5xl text-gold-500 mb-4 block"></i>
+                        <h3 class="font-semibold text-lg">Data</h3>
+                        <p class="text-gray-400 text-sm mt-2">Pandas, NumPy, SQL</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="py-20 px-6">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+                    <span class="text-gold-500">//</span> Proyectos
+                </h2>
+                <p class="text-gray-400 text-center mb-12">Cosas que he construido</p>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-navy-800 rounded-xl overflow-hidden border border-navy-700 hover:border-gold-500/50 transition-all hover:transform hover:scale-[1.02]">
+                        <div class="bg-navy-900 h-48 flex items-center justify-center">
+                            <i class="fas fa-code text-6xl text-gold-500/30"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2">Nombre del Proyecto</h3>
+                            <p class="text-gray-400 mb-4">Descripción breve del proyecto. Qué problema resuelve y qué tecnologías usa.</p>
+                            <div class="flex gap-2 mb-4">
+                                <span class="bg-navy-900 px-3 py-1 rounded text-xs text-gold-500">Python</span>
+                                <span class="bg-navy-900 px-3 py-1 rounded text-xs text-gold-500">Django</span>
+                                <span class="bg-navy-900 px-3 py-1 rounded text-xs text-gold-500">PostgreSQL</span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors">
+                                    <i class="fab fa-github text-xl"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors">
+                                    <i class="fas fa-external-link-alt text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-navy-800 rounded-xl overflow-hidden border border-navy-700 hover:border-gold-500/50 transition-all hover:transform hover:scale-[1.02]">
+                        <div class="bg-navy-900 h-48 flex items-center justify-center">
+                            <i class="fas fa-code text-6xl text-gold-500/30"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-xl mb-2">Otro Proyecto</h3>
+                            <p class="text-gray-400 mb-4">Descripción breve del proyecto. Qué problema resuelve y qué tecnologías usa.</p>
+                            <div class="flex gap-2 mb-4">
+                                <span class="bg-navy-900 px-3 py-1 rounded text-xs text-gold-500">Python</span>
+                                <span class="bg-navy-900 px-3 py-1 rounded text-xs text-gold-500">FastAPI</span>
+                                <span class="bg-navy-900 px-3 py-1 rounded text-xs text-gold-500">Docker</span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors">
+                                    <i class="fab fa-github text-xl"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors">
+                                    <i class="fas fa-external-link-alt text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-20 px-6 bg-navy-800">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    <span class="text-gold-500">//</span> Contacto
+                </h2>
+                <p class="text-gray-400 mb-12">Encontrame en las redes</p>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <a href="#" class="bg-navy-900 p-8 rounded-xl border border-navy-700 hover:border-gold-500 transition-all hover:transform hover:scale-105 group">
+                        <i class="fab fa-x-twitter text-4xl text-gray-400 group-hover:text-gold-500 transition-colors mb-3 block"></i>
+                        <span class="text-sm">X / Twitter</span>
+                    </a>
+                    
+                    <a href="#" class="bg-navy-900 p-8 rounded-xl border border-navy-700 hover:border-gold-500 transition-all hover:transform hover:scale-105 group">
+                        <i class="fab fa-youtube text-4xl text-gray-400 group-hover:text-gold-500 transition-colors mb-3 block"></i>
+                        <span class="text-sm">YouTube</span>
+                    </a>
+                    
+                    <a href="#" class="bg-navy-900 p-8 rounded-xl border border-navy-700 hover:border-gold-500 transition-all hover:transform hover:scale-105 group">
+                        <i class="fab fa-linkedin text-4xl text-gray-400 group-hover:text-gold-500 transition-colors mb-3 block"></i>
+                        <span class="text-sm">LinkedIn</span>
+                    </a>
+                    
+                    <a href="#" class="bg-navy-900 p-8 rounded-xl border border-navy-700 hover:border-gold-500 transition-all hover:transform hover:scale-105 group">
+                        <i class="fab fa-github text-4xl text-gray-400 group-hover:text-gold-500 transition-colors mb-3 block"></i>
+                        <span class="text-sm">GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 px-6 border-t border-navy-700">
+        <div class="max-w-6xl mx-auto text-center text-gray-500">
+            <p>&copy; 2026 <span class="text-gold-500">Vini</span> (@odin). Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
